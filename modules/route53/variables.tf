@@ -1,0 +1,10 @@
+variable "record_name" {}
+variable "environment" {}
+variable "application_ci" {}
+variable "appname" {}
+variable "hosted_zone_id" {}
+variable "new_cluster_alb" {}
+variable "alb_dns_name" {}
+variable "alb_zone_id" {}
+variable "shared_alb_dns" {}
+variable "shared_listener" {}

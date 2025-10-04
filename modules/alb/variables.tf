@@ -1,0 +1,14 @@
+variable "application_ci" {}
+variable "appname" {}
+variable "service_dd_appci" {}
+variable "environment" {}
+variable "certificate_arn" {}
+variable "new_cluster_alb" {}
+variable "app_container_port" {}
+variable "health_check_path" {}
+variable "load_balancer_priority" {}
+variable "load_balancing_algorithm" {}
+variable "path_pattern" {}
+variable "hosted_zone_name" {}
+variable "gslburl" {}
+variable "additional_sg" {}
